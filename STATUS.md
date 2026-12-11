@@ -22,8 +22,9 @@ Brief halaman bilang stdin/stdout, TAPI competition.yaml kit menegaskan: entri b
 ## Bundle
 
 - Kit TERBARU diunduh 11 Des 07:34 WIB dari https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/kit (bundle_sha256 3d28fda7f58bae63a0a7c563da28740c890213bcf97a21dcdb25eaee9b7b84e8).
-- Lokasi bundle: (diisi setelah bundle)
-- Hasil kit check: (diisi setelah check)
+- Bundle v1: /tmp/kit-mst/mst-bundle.tar.gz (109.801 byte, sha256 f67f7736e1b9514912f53958227b0534d3f0a776dbae58ae0699140c758e81b6). Dibuat dengan kit terbaru, --no-discover --session <sesi run cron ini 68b4dd9b>, --system-prompt ~/workspace/system/system_prompt.md (status: uploaded), --prompt-origin other --prompt-via "Muse main chat" --prompt-file <instruksi tetap pengguna>, --harness muse-app --provider meta --model muse-spark-1.3 --effort default --mcp none.
+- CATATAN: --parent-session sesi agen utama (87f320fc) DITOLAK kit (pola yang sama seperti lesson 2026-12-08): sesi cron bukan spawn dari main chat, jadi bundle pakai pola remedy --prompt-origin other + --prompt-via.
+- Hasil kit check (bundle v1, commit c043260d): 16 passed, 1 failed, 5 skipped, 5 at-submission. PASS: competition_open, snapshot, license_osi, entrypoint, repo_readme, entry_size, entry_source, transcripts_present, transcripts_recorded, thinking_wellformed, thinking_in_window, thinking_reproduces (95,7% — 114/119 baris, main.py 90 baris authored), thinking_turns (34), transcripts_run_record (PASS — prompt other, system prompt uploaded, MCP none), thinking_own_work. FAIL: thinking_priced — 0 usage rows (row usage Muse ditulis saat turn berakhir; SELECT saat run ini masih jalan mengembalikan 0 baris). PERLU re-bundle dengan --muse-usage SETELAH turn ini berakhir, lalu check ulang. At-submission (repo_public, repo_owner, repo_created_after_open, commit_in_repo, duplicate_snapshot) akan dicek saat submit — semuanya sudah terpenuhi (repo publik, owner.json ada, repo dibuat setelah open, commit sudah push).
 
 ## SIAP SUBMIT — menunggu agen utama
 
