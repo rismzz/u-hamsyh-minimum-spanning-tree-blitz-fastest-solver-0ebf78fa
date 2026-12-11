@@ -35,3 +35,10 @@ Brief halaman bilang stdin/stdout, TAPI competition.yaml kit menegaskan: entri b
 ## SIAP SUBMIT — menunggu agen utama
 
 Entri dibangun, teruji vs contoh resmi kit, repo publik + About lengkap, commit HEAD = remote HEAD. JANGAN submit dari run ini; submit wewenang agen utama setelah verifikasi independen.
+
+## SUBMITTED — 11 Des 2026 ~07:50 WIB (agen utama)
+
+- Submission: 01a26290-3417-77d2-9770-7ae205efab5f, claim AF-8FXCM-0GBZ2-ENM64-KKTFJ
+- Commit HEAD submit: 0957969552881a61d136396767a6db8dabb18554 (= remote HEAD; STATUS.md mengklaim 3a3bd42a sebagai HEAD final — itu commit STATUS lama, bukan HEAD)
+- Bundle v2 bdf73ed4 (sha256 bdf73ed46f61a4336fa9cb7c2cdf7b300c9ac278895eada0ae86262247984eaf), kit check agen utama 17 passed / 0 failed (reproduces 91.9%, priced PASS, run record PASS)
+- Stage: checked. Round 1 dari 3, cutoff 2026-12-12T16:01:59Z. Tutup 16 Des 08:00 WIB, result due 2027-01-07T05:00Z.
